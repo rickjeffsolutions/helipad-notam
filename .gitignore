@@ -1,0 +1,97 @@
+# helipad-notam .gitignore
+# started this project at like 1am after that incident at St. Raphael's
+# Kofi keep adding his .DS_Store files i swear to god
+
+# THE FOLDER. you know what you did.
+DO_NOT_COMMIT/
+DO_NOT_COMMIT_EVER/
+seriously_do_not_commit/
+
+# env files — todas las credenciales del FAA aquí
+.env
+.env.local
+.env.production
+.env.staging
+.env.*.local
+*.env
+
+# FAA API stuff — voir ticket #2291, still not resolved
+faa_credentials.json
+faa_api_keys.json
+faa_cert.pem
+faa_cert.key
+notam_api_secret.txt
+droneZone_token*
+
+# local certs / SSL — никогда не коммить эти файлы
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+certs/
+ssl/
+tls/
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# node (если будет фронт когда-нибудь)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# local config overrides — Amara added hers and it broke prod, remember that
+config.local.yaml
+config.local.json
+local_settings.py
+secrets.yaml
+
+# test outputs / scratch
+scratch/
+tmp/
+temp/
+*.tmp
+test_output/
+# TODO: ask Dmitri if we should keep the fixture dumps or not
+fixtures/local_dump*
+
+# logs
+*.log
+logs/
+helipad_debug.log
+
+# coverage / testing artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# DB
+*.sqlite3
+*.db
+local.db
+
+# OS junk
+.Spotlight-V100
+.Trashes
+ehthumbs.db
